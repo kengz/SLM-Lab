@@ -113,7 +113,7 @@ uv run ruff format
 
 ### Remote and cloud work
 
-Never hold credentials. Remote dispatch, cloud training, paid capacity and result uploads require their applicable authorization. Do not infer authorization from historical examples. Consult `.dstack/*.yml` and the existing project documentation when the founder approves a specific run.
+Use approved access without exposing secrets. Carry out authorized remote dispatch, cloud training, paid capacity and result uploads without asking again. Escalate choices or material risks outside that authorization. Check the current project guidance; historical examples do not authorize a run.
 
 ## Benchmarking Workflow
 
